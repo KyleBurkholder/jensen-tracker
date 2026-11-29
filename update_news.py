@@ -9,6 +9,8 @@ counts each relationship one time and not one time per headline.
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -114,10 +116,52 @@ def merge(new_items, old_groups):
     return rest[:MAX_ITEMS], groups
 
 
-def main(out_path="news.json"):
+RETRY_WAITS = [15, 60, 180]   # seconds to wait before each new try
+STALE_HOURS = 24              # fail (and send an email) only after this long with no update
+
+
+def fetch_feed():
+    """Get the feed. Try again after a short refusal (429 or 5xx) or a network error."""
     req = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0 (tracker bot)"})
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        items = parse(resp.read())
+    last_error = None
+    for attempt, wait in enumerate([0] + RETRY_WAITS, start=1):
+        if wait:
+            print(f"Waiting {wait} s before try {attempt}...")
+            time.sleep(wait)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return resp.read()
+        except urllib.error.HTTPError as e:
+            last_error = e
+            if e.code != 429 and e.code < 500:
+                raise  # a real problem (for example 404): do not try again
+        except (urllib.error.URLError, TimeoutError) as e:
+            last_error = e
+        print(f"Try {attempt} failed: {last_error}")
+    raise last_error
+
+
+def hours_since_update(out_path):
+    try:
+        with open(out_path, encoding="utf-8") as f:
+            updated = datetime.fromisoformat(json.load(f).get("updated", ""))
+        return (datetime.now(timezone.utc) - updated).total_seconds() / 3600
+    except Exception:
+        return float("inf")
+
+
+def main(out_path="news.json"):
+    try:
+        xml_bytes = fetch_feed()
+    except Exception as e:
+        age = hours_since_update(out_path)
+        if age < STALE_HOURS:
+            # Short outage: keep the old headlines, no failure email.
+            print(f"::warning::Feed not available ({e}). Headlines are {age:.1f} h old; will try next hour.")
+            return
+        print(f"::error::Feed not available for {age:.0f} h or more: {e}")
+        sys.exit(1)
+    items = parse(xml_bytes)
     if not items:
         print("No allowed headlines found; news.json not changed.")
         return
