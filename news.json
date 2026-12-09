@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-08T13:17:46.376390+00:00",
+  "updated": "2026-12-09T00:45:47.243072+00:00",
   "groups": {
     "1": [
+      {
+        "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORml6UEo0S1BTUlRpQ19KYkFzN2JiLThVX2tfWkdrajlrSmlxTi11cFMxQzhwV2JiVXU3Vm9WaFVOWEdiMXozS1FsN1BMVGVnc0lyRXFlUXZXa0N1VWRhSmh0SWVxeHBtYTdvb0lNMnpYN2FfMmNrSHNQT29oT2V5bDhxcTYyQ3FRd3pHQg?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-08T20:01:34+00:00",
+        "alleged": false
+      },
       {
         "title": "Nvidia CEO Jensen Huang: Met Alice Huang at a dinner party in 2023",
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOazNwbGdoM2JNOW55TDlTV0pWSDgyaFJjdmtRUGdSMTljR2VjNVNOLXhQSE1wZzduMFc4V1gwLU9LOEh0bFVjdDYzNTNjWVdHSHFfQ3B4NUFtaG9NWFE3MWVLRHJ4eGJ5aUVSUUlEdDJQX200dzR4azZKcG42SGJKODRRQXlDdUdfSl9ob2F2UTVXVW5PZk5iTGd0bi02V056TnlQVW9vY1Jvdw?oc=5",
@@ -134,13 +141,6 @@
         "source": "The New York Times",
         "published": "2026-11-20T18:05:36+00:00",
         "alleged": false
-      },
-      {
-        "title": "Asian American women feel the impact of Nvidia CEO affair scandal and ‘spy’ accusations",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYUdCZFY3blNlVDctTnpTWTVLb3BjYWRiVFJfU0V5Y2hyazQ0b2lKcjJZYjB1YjNsTUZrWUVodUVPREhlNHdjUEw2VHdfQ0RJUGlFTTZGVVdqcmhSWFdQQV9ReElqS0o2WnN1TjRSNnVmeVVjX1huaWtVa2tybUJBWHpEd3ZLUDZCQ0d2M0hnSWtIbTJHbXFQSEhMcTJib3ltcHRQdmpmUlRqdw?oc=5",
-        "source": "AP News",
-        "published": "2026-11-20T05:01:00+00:00",
-        "alleged": true
       }
     ],
     "2": [
@@ -176,10 +176,17 @@
       "alleged": false
     },
     {
-      "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDVGM2stbnNEMlFtQ0NocEhIc1dldVJBX0pZOTBTazRFME5hMEg2bFRuOU5zWFRPN1ByOHVMRDlVaWlwSTI4b1pWZWhBY2hRYmhfX1F5OGQ3X1Z1ZzN4R2tmY0xiUmJxUXZhbTBMX1RYQm9oa1ljS0RaTGZzbDYwUTl0S2c0TVJfeUE?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-07T14:29:39+00:00",
+      "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-07T19:01:00+00:00",
+      "alleged": true
+    },
+    {
+      "title": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOUJhNmZ3NWFsZDJFTTg4cEtTWkNyLVBzdTBnSG9RTFRWVUNxVTFYdi1hOUUyVXRJNXh4LVJKaUI1Nk9uQnE5SUFSSWJZS2I4OFhHWG1TY3NRVGtXSUFDNHhGZWtiMEk2NWtYazdkMVMxQzFydmdUSGw4SzJoWkVCLU0wVm5EME13UmFhMjNjWlpYekRCeHljaWdqcFREVmVwRGQzYkJHR3JKdXZrNnNoalpSMA?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-07T16:53:22+00:00",
       "alleged": false
     },
     {
@@ -253,6 +260,13 @@
       "alleged": false
     },
     {
+      "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-12-04T07:13:31+00:00",
+      "alleged": false
+    },
+    {
       "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5",
       "source": "CNBC",
@@ -316,13 +330,6 @@
       "alleged": false
     },
     {
-      "title": "Trump has Nvidia CEO Jensen Huang’s back — for now",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
-      "source": "The Washington Post",
-      "published": "2026-12-03T20:36:12+00:00",
-      "alleged": false
-    },
-    {
       "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzdOMkYwN2h3OWFkSWxZVnoySFZETWdXYVdPb2xqS2NsMUU2akd3bVlVSmYtRW9kcG5Vd3ViaF92aTVOMUd3ZmxvUGhfRFVpaHkxS2g2SjlOZDJJek95TzMxald4R3Rfel9wRFo4SUh3X2xLeThHSmpaWGhxV2RRVGJPWEdJYzlVTHBmLVJGX1A1VmJ2Tmc?oc=5",
       "source": "NPR",
@@ -372,6 +379,13 @@
       "alleged": false
     },
     {
+      "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkd3Z2pEd2V1dU5tc0RnXzZTZjRRX3o0Q2MzbktJUllTTVlfOHRUc3FDZmtGbVB3aXd5azNBQ0ViYTFJMEJaNkE5eWlCSXh5OTRMVS1LaTdjYTNfY3R5Y1EzNWxEZy13NEdhaW9oNFZTU0NxeXpMeU1OcTFYWktkc2FwckZfSGpOVHJxdlVRampKYS15VVJ6WTNSdDNJQnd1c1J5RHVhYVZVN3J1aGRJaXFyNzY1cHM?oc=5",
+      "source": "NPR",
+      "published": "2026-12-02T22:19:02+00:00",
+      "alleged": false
+    },
+    {
       "title": "Nvidia’s top lawyer contradicts CEO Jensen Huang testimony in widening inquiry",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmthQWNvVjdqVzg5d3pXMm9sS2JOamk1VFBwNER4R256SHd1UGJqTnA3S1RLR0xaak42TGJEY25ITmtraUN4VWw5ZEdic0hoOGN4V0N0OXRiNEEwNkNKWnl2dDBiUnZtV3hGR24xQTJpN0lnLUhzQV9jQWV0M1hWeVBqS0dILWVXYjU2Q3hpUGZ0SElWbG5xSXZ5ZWo4cjJXMDhYZmpDZUM?oc=5",
       "source": "AP News",
@@ -379,10 +393,17 @@
       "alleged": false
     },
     {
-      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+      "title": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGRJZHBpT1ZmUXNneXIzWFRRWnQwNHA4ME9IeEd0WWNUWFhFYUFXVW9xX1RMOU9vUmxCcDNIMEFnby1KLW1OdFNucjhMbWxLeW45a0lwVTNzRzhNdHliempjdDA4Q0tnYU1zdWxJRDdVZGEzNUNRa2NvWU1qQlBNNmVRaWtydEVqb2J2ZWdR?oc=5",
       "source": "The New York Times",
       "published": "2026-12-02T17:37:20+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRVJUakJKQ1JMTFVIbUx4dkpJcndqaEtRdHVwTnBxbjduNGxsa0hScjdpcG41N3k1MGFyWGUtQnA1OFJreG9Jb09Od0pMaGgteml0MVVXQmVGa0RqYXRHNXZIcUlNLVpVVXlzd9IBckFVX3lxTE9xbUZ5dG85RTRRSl9JaHRyVGk1Q05DV0ZCNDFvTEYtNVRDQWFKbG5YZG9ha3BUSldSRHNTYVY0MTJ1eWtBMmc2OHdfM3l0R01iSjdNZ2syUDNhc0VjZ1pzSkhyc0VvV3A5UE1ZYXhjU3MxUQ?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-02T15:26:26+00:00",
       "alleged": false
     },
     {
@@ -425,27 +446,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmVVYzR1SkExTGg1WDBlYXRKcUNlVTVEMS1RcUJBNmluMV9XWlQxVjR0dG1pU2p6OTNWb2MxLTZnZ1VUMHkxWnRrdEE0SVh2eUprZVN1RFRaajVjbDZMM0VKZUxJRGR4UEpwU1hQelZpMVNvU3JmTWpySmctbFFvaUR6WjBQazBhdEE?oc=5",
       "source": "The New York Times",
       "published": "2026-12-01T10:03:50+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUG1ib0VRd1RCbm9HdE9hVTdXT3RqcmpNWm5RYlRSRE9KY01YQWVTVUZ6RFlNb1NkSGNETm5HWTAyYkt0TlVvM3hvUnREYVlLUkxHcE1zb3NJSm1ranBpV0FCWmFuUTFZc3puZzFIc0xlYU5WMDcyeUVNQmxQZGpOdGpPeGE5M250Wnc?oc=5",
-      "source": "NPR",
-      "published": "2026-12-01T10:00:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang's congressional interview to be under oath",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeVlPQXdZeFdrQkRZcWl4dXEtd01henFXamZRbXRmSUxiZU5MQVd2NWt3b0ZWR0l3WnU4c1E2cGpUOXhFMV9XamNlUU9OQmNYM3B0Ti1KWEJaZHJ2ZTVFdVZubFZWclBwUFp3R3JJNnMxUVJLSXJHdmFidnY1cDVWbmVIYk83TmF6dGpGak9ZXzhUTmN1MmZPUGlzLWFMMVIyTTJVR081Y2VkZUk?oc=5",
-      "source": "Reuters",
-      "published": "2026-11-30T22:17:38+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeExhbTlWdUdTUF9NODFlUVFrejc5Z0tYb3ZHTDNHNEdiOEREMl93MlpnUUxWV2tLS1Z1bm53QlN6cTVUa2RDTEh2VHFMeVQ2bkZ1cGhWazdtcngxSGUtejk2UmxwZlBQYy05cXoxRWpGdWlMOWRvMlpPYk5vbUFHQ05yX040U0XSAYwBQVVfeXFMT2lqMlJOdERlTjdtcy1UYjZKN056azNkdVRILXBkeVlCWTFzVGFQeGxCa2dhWUxMVnhSS282UkhVTTdTSzBEejJXaDVLbEl6aEpCRTdVZjhiNWlHMjZJN0tsdmhuZXUwVTZteTlHeFJ3N0VpczNMZEF3QW5xMEZwblRka2NwUkNaMlhWOGE?oc=5",
-      "source": "CNBC",
-      "published": "2026-11-30T10:30:01+00:00",
       "alleged": false
     }
   ]
