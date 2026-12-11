@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-10T19:44:53.367301+00:00",
+  "updated": "2026-12-11T10:18:05.387349+00:00",
   "groups": {
     "1": [
+      {
+        "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
+        "source": "BBC",
+        "published": "2026-12-10T10:10:25+00:00",
+        "alleged": true
+      },
       {
         "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
@@ -134,13 +141,6 @@
         "source": "CNBC",
         "published": "2026-11-23T05:08:03+00:00",
         "alleged": false
-      },
-      {
-        "title": "U.S. Tracked Alice Huang’s Contacts With China Spy Agency During Nvidia Affair",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVzVyaXo0aXJLT2VuWXdDRlJIWEw1RDBlTWtxcG9RN2ZydEN0T2U5dnlCRnJXWFVKeVZ2X2JXUmpHUTQ5d0tCNHFGc0VKZHE4TFdVQXFId1k5YkRGU29pdF9VM3FES1ZDbEItTW9rQWRYQTVTakxtMG1uVnZwV1ZTRmc4XzV0MmtVX2NWYUhvWHM?oc=5",
-        "source": "The New York Times",
-        "published": "2026-11-23T02:17:16+00:00",
-        "alleged": false
       }
     ],
     "2": [
@@ -169,29 +169,36 @@
   },
   "items": [
     {
-      "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
-      "source": "Axios",
-      "published": "2026-12-10T19:17:41+00:00",
+      "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWU1WYVZOaENsbTJEN1FkMy1fbjNXVk9JY2hnUmkyaGc4UTB4OWF3MnVMeXI0RnBEU0JET0w5dExOM2QzNHo0UWoyRlV2UXFxdUlrSFhkVFpFRU9iS3JTTmcwSDFOOGkxNVMzbHZNREtaRTA1NnNvZE1hcWVpYVlVQWJQc2hoQXliX1ZRSjRPbUN0RHFUTnc?oc=5",
+      "source": "NPR",
+      "published": "2026-12-10T20:19:00+00:00",
       "alleged": false
     },
     {
-      "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+      "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5",
+      "source": "Axios",
+      "published": "2026-12-10T19:39:31+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOFRERVNKeEwyLWM2SjBibXlpS3BkMGpUdDdPd0hvbWdHamc4WlpWdWhIM3ZUQUx0ZGRRbU4xMDZuaTV0Mlc2N0Q1MUxZdmlEN255OXJIWUo0WWJnQ0J5cU15Z3Nsb1lfb0hYRG9EWFBBck9uS2VJeW9DcDJvYjZDdTQ2Qjl0M1XSAYwBQVVfeXFMT01EdWc2UTlOZUhzMVMxemFsdUtfSHUzbEJySndLbmx2alFUTHdQXzVqU2RtdW5tYjJtblB1ZmNDU1pGN3lxNWNLSU92MWpRaHN2Wld0Y2xTRHA1YjFXbzhfMERkMzF3OENNTWVKbG5XUVFJSzY1V0x5REdmVDM4TGl4ZDU4WG1SYmp5SmQ?oc=5",
       "source": "CNBC",
       "published": "2026-12-10T16:55:21+00:00",
       "alleged": false
     },
     {
-      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3dkMnJsVFdxYXJ2eDExdm1WOUUyZ1BSeWdGWk0tXzZfc2RBSl92YUVaN3BPNjRwTmkzZGdKQXNxejYtYlppYUM3ZHcxejlqNnN3NWVpZUlEMUtzeGtHVi1sRGxVSFBZLVFZVXg4a01qR1E2TlJReUhfaE5TSGd2YVpR0gGHAUFVX3lxTE9wLVI4cXRVMDNmOW5TUUNBWkhvTGFXUDFyc1RPZG5hWUNzT1NtRDM2SjktRGQwT3RJYy15ZlVKa1hseTVYODk1M3pFZm81d2NEUlNvTHJKUy1ucmZ1OTNzYmkzcmhOY3lScURkYVRVejNzWjlzcWFEZVJPVXdVY2VpTVl6X1IyMA?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-10T12:00:01+00:00",
+      "title": "Jensen Huang Returns to Capitol Hill for Grilling by House Intelligence Panel",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWVoTlA5NWJLSEFuaFVUN3ptRGU4amk3T2FxdlRwQ00ySmtZX2c0SEdMUnVvM2tMTUo5Tzg2VmdZaE1MT2gycW92bzJMallTbVJHUFhmZ0lNbDVGYkZFZlVPN1Z6NWswcGZrbUtpS29rdHc5V2Q1NGJUTXJwWnhCRlQzUkRCeDVkdU5hRTE3MW9KWW1lMk1oVUVzeE9fRlN6RVE?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-10T10:04:37+00:00",
       "alleged": false
     },
     {
-      "title": "Jensen Huang Returns to Capitol Hill for Grilling by House Intelligence Panel",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdWVoTlA5NWJLSEFuaFVUN3ptRGU4amk3T2FxdlRwQ00ySmtZX2c0SEdMUnVvM2tMTUo5Tzg2VmdZaE1MT2gycW92bzJMallTbVJHUFhmZ0lNbDVGYkZFZlVPN1Z6NWswcGZrbUtpS29rdHc5V2Q1NGJUTXJwWnhCRlQzUkRCeDVkdU5hRTE3MW9KWW1lMk1oVUVzeE9fRlN6RVE?oc=5",
+      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
       "source": "The New York Times",
       "published": "2026-12-10T10:04:37+00:00",
       "alleged": false
@@ -211,10 +218,10 @@
       "alleged": false
     },
     {
-      "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFFOMXdJUjM2S19TOVZpSEx1c1R2SjdJUDFDYjlpdFQzcWkyNE1qUVp5dW1rU05UeEdvQUwyd2htc0hONmc2SjhEY2hyOGxZWldvX05mNGdDWXdXQTI4dHh4bFRaY3V3WVpmdEFhRVEycFZUQ1psb1dOUGI5dGhMdExB0gGHAUFVX3lxTE9IMjJ2TFdSc1NVNWtvZV8yLWNuOWZMTEgyM3k2RDVhMS1tM3dUa3ZmNUExdlZzcGFHTUoyUWlnU1lDSlZyWXpWc1NRS0gzZDBKQ3lIUDFFRVVPVy1kb3FBc1lrLXh1elpaaXgzYmNwZF9VUmVvV1Qya19IZV9URThHR0UtSzJKSQ?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-09T18:00:35+00:00",
+      "title": "Nvidia Updates: Chief Downplayed Affair in Closed-Door Testimony",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBNMkdST0d1ZGhFU0hoeTBzMXA3Qm5yWkdXY2tGS184clFvODJqZC05TTdPMHdjeXNrUWlLQ0hXbG4wWFBncFJlRGpjdVBiM3JLUnRyV0diRHJyUV9TWTV1akZNOERybEdPY0JOejNRUUVGRDZUenFV?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-08T08:00:00+00:00",
       "alleged": false
     },
     {
@@ -225,17 +232,17 @@
       "alleged": false
     },
     {
+      "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-07T19:01:00+00:00",
+      "alleged": true
+    },
+    {
       "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUc0Q2NGOUFKcW9GNEVOU2JFY1cyTGRudHNrc0VMT3dVRURCMnByRzBpc3pXV2ZkOHA1cVM3U0tZU0NDU0xqcHJrX3g3UUcyTTZ5bzdua3loVzNJeE1oNnJpcXhhcTRNVG1uZUF1eGs3Q0dFS1UxWUVZQTIyeXAwRDB4MzBxVHM?oc=5",
       "source": "CNBC",
       "published": "2026-12-06T20:36:32+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB?oc=5",
-      "source": "AP News",
-      "published": "2026-12-05T04:10:00+00:00",
       "alleged": false
     },
     {
@@ -253,6 +260,13 @@
       "alleged": false
     },
     {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GZXUxZlBzeDlVQUZqekVxWFUyWHN6REREcFBfNjdlSURoeHJvY0ZNd0lzQkZUWXJVNEU3aG5qZWNSMmcwaEtrai16S2RHZkY3aFBjc3YwRE9sejg?oc=5",
+      "source": "BBC",
+      "published": "2026-12-05T02:08:26+00:00",
+      "alleged": false
+    },
+    {
       "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeENGQUp5R2JrQUFTXzZPbWo1TnNUbVZfWGFIb1NEaVBpNHR3cE9BVGQ1T3hsZUNuNkM2aUcyczJkU2FmNGgyQ2lHcHhOREFfQzRwbk5wQTM3YWVtQ0I5Q3FrR0syLWVYaTgxYThfeVZTanNDc1RLSHBXVmVGSnJTZ2RnYzJOTWdSQ3hnbnpNT2xSUdIBlwFBVV95cUxOekctVW1rTnhPaDZ0S1RGRExseE5RbjQ1N3BiMGRoNzVnMWZzQnRmcV9EREN0TDBERTExNmFmWFR0UkIzbXdXT1IyYk5aR2RqMWZIOG8zTVg1NDB5YzFXSlUxcmxUc2lTLS1wTmVoOXcyRTluRkNZUWJuV3VnR1NyanpiSEI5bXhOb0tiZkRUc2t1QmRoQXB3?oc=5",
       "source": "CNBC",
@@ -260,31 +274,10 @@
       "alleged": false
     },
     {
-      "title": "Nvidia faces only more scrutiny after CEO Jensen Huang’s bruising week in Washington",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSEM0SWJNa0xzVHVaR05kRUFHWmtsMFhfam9RSXJhQ1lvR2FzcnpCUWF2dG9MQUFhcUtpRUpfMWxiUmg3RkVOTG9qLUtjOVpLOGxsQk8wVEZaMkU1Vm5FaTBQRnAxN0Z4VXI1RURoc3pZSEJUUlhtQzVray1pbXMwU2ltY204RENYVkhwNkN3X2dWWEE?oc=5",
-      "source": "AP News",
-      "published": "2026-12-04T18:21:00+00:00",
-      "alleged": false
-    },
-    {
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUUZ2WkxfTWlFVjNlLWc0U1dndHRhVGJnVmdyYi1MNjJpYzVQM1ZMOGxVVmJXRFhCcWVhVE5OTTJyWW9fdW5JSDVzWFNWMlR1R1VHNWFNdlc2cktlSUVuQ3hUVlQtUmkxWTR4ZjRTQ2VyaW9EeVlyVlhheWZwUDRITEJJYlNlemYzRTdsX1Jkb29BcF9oelB0V2JGUk3SAaIBQVVfeXFMTlVITlA4Zk9ubVVPTTYtYXhLQ3JHb0VURHBqUHoteVRvdl9WOEVrTE5qci1vV0hOS2phbUdMaHRvZUVEMW5hRXBuZ2lYUHN6WG1rdVN5SWVERWNpZ3pKRlpxdlpaVVZ5MUJKRW1mQnVWRVl2WTU3Nl9ocENsRnpxankzaExlV2pabG5Cd1U4UGlNZnFvNDFXdHZ1dHFrb0I1V19B?oc=5",
       "source": "CNBC",
       "published": "2026-12-04T18:14:43+00:00",
-      "alleged": false
-    },
-    {
-      "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjhkaFVLMjhVN3lUSF9hUXd2RXhFa1cyT19MY0Y0MlNGZ0F0OVpBSThWLXAyVkNTQTM3M3l5SnROOVZnQThDMF9heDFJR0NEZkNPV2lBX3g1LWllank0M19oMGhTX2Fob0Z1bFp5Ukh0RUt2WTJLZ3ZMWDdmdFR2NGVwaDNQdHVzRW5Gc3hid192WC1Ial84emp4dldwb0RWV1ZFVHFQUXkzM1ZkektZc0g0Zw?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-04T16:59:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-04T13:56:00+00:00",
       "alleged": false
     },
     {
@@ -313,13 +306,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVMzdUMHhKOF9pVnZ6aFo0OHNyS05ndU5UcmtMNEdDTUo4aHlRWnlfcF9rZXp4YURfcEdQdVZWdzVIcUJ4MFJiOUEzVGRPQkdQN3VkMkFQaXYxZ1dySjNMM2Qya3Vxb20tdkpsVTJEZlZWaWVaQWRVUmlEYXUzajDSAYQBQVVfeXFMTjUyMU5mX0dBdFNKNUlKTkYyWExKOGhMYmhJdkQyQ0JRd1NOY1IybVJsOFFQTzlzaUxNdGVMeFpVUGpsaXZjMUJDNWg0QVlqTktmY2NsNUZkTHhtaXNUd3dPVktLYjNlZGx5bXNHUXdvZzN3T2U5QlhtSFpfZ0tUTlJES3pv?oc=5",
       "source": "CNBC",
       "published": "2026-12-04T01:57:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-      "source": "AP News",
-      "published": "2026-12-04T01:42:00+00:00",
       "alleged": false
     },
     {
@@ -365,6 +351,13 @@
       "alleged": false
     },
     {
+      "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-03T20:48:16+00:00",
+      "alleged": false
+    },
+    {
       "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzdOMkYwN2h3OWFkSWxZVnoySFZETWdXYVdPb2xqS2NsMUU2akd3bVlVSmYtRW9kcG5Vd3ViaF92aTVOMUd3ZmxvUGhfRFVpaHkxS2g2SjlOZDJJek95TzMxald4R3Rfel9wRFo4SUh3X2xLeThHSmpaWGhxV2RRVGJPWEdJYzlVTHBmLVJGX1A1VmJ2Tmc?oc=5",
       "source": "NPR",
@@ -400,6 +393,13 @@
       "alleged": false
     },
     {
+      "title": "In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNalZ6VWpwUm9vdWFOTjhYYTRzTFlFWEpubWczWmhJWnRIcXBsRUJKTDFacWpROHhxOGFIdkRzampST1N3QzFZTUJlQ3ZSblFLeU9MdU5DUzlhMjgxT2ZGQ05WSXZUWWNXdmx5OTBoLW1oYkNoTWJvTkxjblJjY3ByN2ZHcw?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-03T12:58:38+00:00",
+      "alleged": false
+    },
+    {
       "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFJGVEpVOUJnMzBuNnR1T2hncVk2VU02ekIzNmhkMENRT2dyM2RnS291TWNIQUxRcWRLM0RjQ3BPMVlKN3cxOVkzelhscjVUVnJiSDFxWHlZemVwMEczOHBrWXh0MHE4VTJ1MXVDVDFYb3cyX0NNMm4xUmc5c0M3b3k4WXBoZw?oc=5",
       "source": "NPR",
@@ -407,17 +407,10 @@
       "alleged": false
     },
     {
-      "title": "Jensen Huang holds $52.5 million less in Nvidia stock than he did in September, and his filings don’t explain why",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FNmJOWW40R0pzenBLb0ZfMTRNbnVMT2JrV1I5dk11ZXBvSDJNSmxKU1BxZUJjeG52RWxHLVdDdjhnX285R2VOT0Z5MG56R3NxdElSMFF5OW9kYWdMdkktakVzYS1xV29TbFoxWDJ3TVljMjFHOUgtT3pKUzg?oc=5",
-      "source": "Fortune",
-      "published": "2026-12-03T03:47:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ0dvRDB2VzlFUUN5YTFYd1JVbHR3eUF2MG84R2NOSTVReDExbmFwZHpEY2tib0V2MGhFN2FLNncyWHQzTW11TFRnSnU2OWkxQ3NaU3JYcjhMUWF3ZmNJa0ZxVFJIWmxpOE1PRXFraWxNUjlsdHF2dzl1Z2FmZXV1QktYc1RYMDVTNlp0QnNTSFdiTlBKbU0xNlVEeGV1Y0xwenpxbkxHN2s5Qkh2aEhCOFRjQlBsakxjWjM1WEJzRzhLNm0t?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-03T02:47:00+00:00",
+      "title": "Jensen Huang faces bruising questions over affairs, chip smuggling at contentious Senate hearing",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+      "source": "AP News",
+      "published": "2026-12-03T08:00:00+00:00",
       "alleged": false
     },
     {
@@ -428,13 +421,6 @@
       "alleged": false
     },
     {
-      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRVJUakJKQ1JMTFVIbUx4dkpJcndqaEtRdHVwTnBxbjduNGxsa0hScjdpcG41N3k1MGFyWGUtQnA1OFJreG9Jb09Od0pMaGgteml0MVVXQmVGa0RqYXRHNXZIcUlNLVpVVXlzd9IBckFVX3lxTE9xbUZ5dG85RTRRSl9JaHRyVGk1Q05DV0ZCNDFvTEYtNVRDQWFKbG5YZG9ha3BUSldSRHNTYVY0MTJ1eWtBMmc2OHdfM3l0R01iSjdNZ2syUDNhc0VjZ1pzSkhyc0VvV3A5UE1ZYXhjU3MxUQ?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-02T15:26:26+00:00",
-      "alleged": false
-    },
-    {
       "title": "\"Willful blindness\": GOP chair rips Nvidia CEO Jensen Huang after 12-hour House grilling",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd00yTHZObW9vSGVCSFlkcnM1Ym9IRzgwdWN0NExycGNhNDdDZVBvZFdtQkktOVRlU3MzUmxpbm5sdUpobUJJSzYtX3RrZkpHVkdmb21GSVpDRWlDbkdrU0tZUWMxRnRCOG9yOTlQNkpid0NULWNMRjV4NjhyRnFwQ2hYSnE4dw?oc=5",
       "source": "Axios",
@@ -442,10 +428,24 @@
       "alleged": false
     },
     {
+      "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbkk1alBYRkwxUTNTWmlVX3JqTThfZlhfZ3BPZ2tsR05tU0xpTXhUS2NKVUhqd2dwVUNWSzd1Q2xyUUtBc2RXLUdVMHZJN2JNSTF5RU9HMXpveElrWHp3V212U1JpLXVydG0zWFkxV1V4TWxvQ2U1b1pSYWJGODh3QndBTHphMkxGdlJ6LWxhRm92VmtaNmhwWDZzb0pDTGExQS0yckVpdlB0al9wc1E?oc=5",
+      "source": "NPR",
+      "published": "2026-12-02T09:43:02+00:00",
+      "alleged": false
+    },
+    {
       "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJjVjdwODdlVWN0MHMxMlg2dGJpbGVkYWhZZzF6anVlRnRvVVpGanBZUHU5eVYtQ3djb0RBVkJjWTNHb0k5dGdEVVJMcmtsZWgyYTdWY21CLVpmUTdfM19TaUhhZEU5QUZtQ0Z0V29EdE1Bc3Bvd0ZwUHJJT21QaE5oX3bSAYoBQVVfeXFMT0hTbE9oMGNKLV9qUzdUeXZlRTREWjRSTVZ6ckJXeExJS28wRWdXckdLN3RhQXVVenNLaHBzdE1sWjJWbkFHY0hkR1JxUE1VQnNNUEtmb084cDdpOG9uY1dZRW5pclZJTHhSUTBwWU5NSnVMT1J6WVc1ZTc1NmdVWm5Qd043YlFVYUxB?oc=5",
       "source": "CNBC",
-      "published": "2026-12-02T10:11:12+00:00",
+      "published": "2026-12-02T08:00:00+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZRVJUakJKQ1JMTFVIbUx4dkpJcndqaEtRdHVwTnBxbjduNGxsa0hScjdpcG41N3k1MGFyWGUtQnA1OFJreG9Jb09Od0pMaGgteml0MVVXQmVGa0RqYXRHNXZIcUlNLVpVVXlzd9IBckFVX3lxTE9xbUZ5dG85RTRRSl9JaHRyVGk1Q05DV0ZCNDFvTEYtNVRDQWFKbG5YZG9ha3BUSldSRHNTYVY0MTJ1eWtBMmc2OHdfM3l0R01iSjdNZ2syUDNhc0VjZ1pzSkhyc0VvV3A5UE1ZYXhjU3MxUQ?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-02T08:00:00+00:00",
       "alleged": false
     }
   ]
