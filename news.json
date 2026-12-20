@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:25:51.996066+00:00",
+  "updated": "2026-12-20T13:24:39.708911+00:00",
   "groups": {
     "1": [
       {
@@ -183,13 +183,6 @@
       "alleged": false
     },
     {
-      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-17T03:00:58+00:00",
-      "alleged": true
-    },
-    {
       "title": "Nvidia's Jensen Huang admitted more sexual encounters with foreigners in closed hearing",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEdTlHb0duNWlFbmV0U0NNSGRGQUVSNHY0dXJVeERyZnFmUmF0dkJwbVF3YzVnRUVtRlZxVkdGb1VsOGVvT2FGU0NBaTdaTlRaVG5PTkZVa25zTG8?oc=5",
       "source": "BBC",
@@ -250,6 +243,13 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVVLRVVGMnUyOG1WLWpUajYyQWtOZGdRSG9BYjNEXzFCRUZBSGdtN2hxSm9KY0RIUUM2SXVOeFZXRFZWdV8wcTgyZFp3QmhFOExxUHVXbGpvZVh2MXlKTG5NRHZCNllqYTdvUjhQVkFyNXdrSm50WmFBZjUzLVdQMHpaRmVlSW8wWDluY1pCZ0tOUQ?oc=5",
       "source": "The New York Times",
       "published": "2026-12-14T23:10:38+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Before his recent scandal, Nvidia's Jensen Huang was known for his leather jackets",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNalZhMXZVOFJlS241OFZoU292SjFmck1FR2txTkZzVUFiYnhKQmdCRmdQQWVlWmN0d0RsMGdKbU1mR3ZSNFF5bUpLQVVLcDJjd014VkdvRTNZZS1SdjhMME5SZWN2QmNPOUdMakZ4X3c4amZieHhqWkdJRjROUkg5anVBODE0U3ItNVNyblM2RlNQMFV3SmZQSUNfV3F5bUsxbGMxMW51QTJkZWJaVFZsYXRjS3oxZWl1alhJcVF6aFVKcTZ6ZUw0?oc=5",
+      "source": "NPR",
+      "published": "2026-12-12T12:40:34+00:00",
       "alleged": false
     },
     {
@@ -358,6 +358,13 @@
       "alleged": false
     },
     {
+      "title": "The Rise of the Anti-Nvidia Republican",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFFfbWE1T2N1RzRVN3FrUlMwNzFic2NvYXg2RHZoTEVkT3NvZkJoaWlRVDJTTDF0LWduSEJoZTdMb2t5WERKd2R0Y3o0elk3bU15cXFrNjZ4dnBqSTdtbDNNOUlGRF9vNlFjZnpseFpNMzN3WDczaFl4TVB4UzJGcjJGUktpNWlRcVBUOWNRLVhZUQ?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-10T08:00:00+00:00",
+      "alleged": false
+    },
+    {
       "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWnVYY3NWQ054Y2x4SUo4c0pPYjNULWdWeG52cHhNXzFSaEQ0aWVRM0lmQWlBMEc4MF9fX1NtTEhJNWQxLXJoR3RQeWlpelZoa3JnY3VKb1FIaS1FbXhlZlN3bU9CWTMwVzlOdVJwc1NSemYtY3BMZHpuMlJCZFpuRTJrZTFWT1ppMU1EWGl3?oc=5",
       "source": "WSJ",
@@ -407,18 +414,18 @@
       "alleged": false
     },
     {
-      "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-07T08:00:00+00:00",
-      "alleged": true
-    },
-    {
       "title": "Jensen Huang’s Tax Dodges Have Grown Along With His Wealth",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVDVGM2stbnNEMlFtQ0NocEhIc1dldVJBX0pZOTBTazRFME5hMEg2bFRuOU5zWFRPN1ByOHVMRDlVaWlwSTI4b1pWZWhBY2hRYmhfX1F5OGQ3X1Z1ZzN4R2tmY0xiUmJxUXZhbTBMX1RYQm9oa1ljS0RaTGZzbDYwUTl0S2c0TVJfeUE?oc=5",
       "source": "The New York Times",
       "published": "2026-12-07T08:00:00+00:00",
       "alleged": false
+    },
+    {
+      "title": "Vance says US told Nvidia's Jensen Huang he is not under investigation",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS03ZXV6eEgwdXNUQ0ZvUWdmM3Eza0RJTlhsWTM0cVZPdV9zdnZmNW9lOWF6TjZCN21OVXB1aGVzVk9WZUhDZzdwQ0RIaTdkTGFSUWdHd0J5V1lPeXRfX1MzcTZxRnF5WnZRdVV1Q1o0eGd1MHhnc2hkWGNpcFlUMmVtel9IbU9VMlRrbUZsem5Kc1ZBdnRHOE1LMWQwaENQMlA0YzI5eC1oanl3OUNBSA?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-07T08:00:00+00:00",
+      "alleged": true
     }
   ]
 }
