@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:22:47.948653+00:00",
+  "updated": "2026-12-23T23:01:38.456036+00:00",
   "groups": {
     "1": [
       {
@@ -172,7 +172,14 @@
       "title": "Inside Elon Musk’s Relationship With Jensen Huang",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNFc2ejIxS1hUZnV0dG93cnFpbllQcGFhMXY3Mk91cjBqdEc0SkNJOUhjOFhzOG1zMVVRTlRFMmpDTm9tNHV4alVlQ0FXU05PSktmSHdFaTNwcVU4YjhOLTFveE9ybWoyYldLSHIzdzVEeDJyUURMM3V5dDFKNG9QRU5DNVg?oc=5",
       "source": "The New York Times",
-      "published": "2026-12-23T10:02:40+00:00",
+      "published": "2026-12-23T10:02:41+00:00",
+      "alleged": false
+    },
+    {
+      "title": "How Big Are the Legal Risks for Nvidia and Jensen Huang?",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3h0Zk5KZ1c1T21qd0lRSDkweng4WFJsQWd5X1V5cU5nejA3MXFXNFp5WGtuRExpNi1QVWQzSnBxME9NVURKWnRWSUUwM0dMLTRaWXVZaUxsdlgzcW5ySjdRMkxKNXVHelFxN0RPbDZKckZfY3RzU2d3X2N5dHRmWXBfVEdrWHVXWVAyZ1hURXlYTmR2OW42U05ZRXo3TUtXbmF2SUVEcnJuM0ttbTVOMEh5amJqYmJm?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-23T05:01:00+00:00",
       "alleged": false
     },
     {
@@ -302,13 +309,6 @@
       "alleged": false
     },
     {
-      "title": "Nvidia Leader Wasn’t Among the Billionaires at the G20 Dinner",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLXpGV183dmNYZlVvUlhCREIyWW1TWHlhNENTY0VwYWdTS3RGTFlhRHJmYjJUVnhKcVVFQ01MSDVNdnpGVjFoRzMwRVB0Qlp6MjJnbG5qZ0txWGJkVlphbk1fcU1iaUh6YVlkbEU3SzZMQjVoU052VEV1X2JjaGxSSEl6TldTM2tDUDUxTWlqZ3BZZw?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-14T08:00:00+00:00",
-      "alleged": false
-    },
-    {
       "title": "Can Jensen Huang survive as Nvidia CEO?",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcktFeW1rWE9lc25rMmVuWTc2XzVhclFhaFN4S2c1d2luMVJqbmhwY1pQXy1TV0Q5eTdjQ0tYZE9Pb1pIYXp5RkFnSmVweVFheUt4QzEweUpVRHBONkhvV1d3eDNVV1YxTWZQR19BUnlxeDgzQUVVUTVKZ1R3NFdZTG5wQU9kSDBjc2JZ?oc=5",
       "source": "NPR",
@@ -333,6 +333,13 @@
       "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQk1vRVFnQVBUa1J3ZElrdnVTOWZ0RHBLZF9Pb3UtaUt3V2ZrSHlaU3dMUERoRnJDREw1Z0FtbXVURUxhcno3YjdlcEN4VV9zcWtzZU5SLUV2ck52XzcxbzJnekd4a2x1dFZISWo0Rk55V2ZFRFJOeDAydzlrOG82a0ZRbHVlYlhWOW1jSVQ3dHM?oc=5",
       "source": "The New York Times",
+      "published": "2026-12-11T08:00:00+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
+      "source": "CNBC",
       "published": "2026-12-11T08:00:00+00:00",
       "alleged": false
     },
@@ -393,6 +400,13 @@
       "alleged": false
     },
     {
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3dkMnJsVFdxYXJ2eDExdm1WOUUyZ1BSeWdGWk0tXzZfc2RBSl92YUVaN3BPNjRwTmkzZGdKQXNxejYtYlppYUM3ZHcxejlqNnN3NWVpZUlEMUtzeGtHVi1sRGxVSFBZLVFZVXg4a01qR1E2TlJReUhfaE5TSGd2YVpR0gGHAUFVX3lxTE9wLVI4cXRVMDNmOW5TUUNBWkhvTGFXUDFyc1RPZG5hWUNzT1NtRDM2SjktRGQwT3RJYy15ZlVKa1hseTVYODk1M3pFZm81d2NEUlNvTHJKUy1ucmZ1OTNzYmkzcmhOY3lScURkYVRVejNzWjlzcWFEZVJPVXdVY2VpTVl6X1IyMA?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-10T08:00:00+00:00",
+      "alleged": false
+    },
+    {
       "title": "How Nvidia has tried to influence congressional regulation",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWk0zQVJTQmotaVBnM0RlTVphYWgycVB6Zjk5aWdMSV9pR1VaZHNKOHAwTWZPcnVFcU5uejZfZ0s2ZHZTUHZrbDNNeGlaQ3ZRRmFORlhYWld5elVSRFEwV1NkWXkwNEIwZ3Q4eG1ISEQteUtSbXUtYW5pZWVpcUM1UnNzaktpcDJxRjlUMWZn?oc=5",
       "source": "NPR",
@@ -400,16 +414,16 @@
       "alleged": false
     },
     {
-      "title": "The Rise of the Anti-Nvidia Republican",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFFfbWE1T2N1RzRVN3FrUlMwNzFic2NvYXg2RHZoTEVkT3NvZkJoaWlRVDJTTDF0LWduSEJoZTdMb2t5WERKd2R0Y3o0elk3bU15cXFrNjZ4dnBqSTdtbDNNOUlGRF9vNlFjZnpseFpNMzN3WDczaFl4TVB4UzJGcjJGUktpNWlRcVBUOWNRLVhZUQ?oc=5",
-      "source": "The New York Times",
+      "title": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2h2bUd1Y1RXVGFKamp6My1BUmE4amlCRndub1pFdURoVEhFUWhfLTlHdTFrNG1oZFN5QVRUckFiWnlLa25rVXFyV1FzbkRuRzBNYmNub2VERVAxS3dRS1ZFZ3Z5WVcxWDYwbGRLVjVtMWZYajRBRVZ4djd2OTU0NG5RbG84cDMxT1NpSmE4LVlPeTQ5TXh1dUN3?oc=5",
+      "source": "AP News",
       "published": "2026-12-10T08:00:00+00:00",
       "alleged": false
     },
     {
-      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN3dkMnJsVFdxYXJ2eDExdm1WOUUyZ1BSeWdGWk0tXzZfc2RBSl92YUVaN3BPNjRwTmkzZGdKQXNxejYtYlppYUM3ZHcxejlqNnN3NWVpZUlEMUtzeGtHVi1sRGxVSFBZLVFZVXg4a01qR1E2TlJReUhfaE5TSGd2YVpR0gGHAUFVX3lxTE9wLVI4cXRVMDNmOW5TUUNBWkhvTGFXUDFyc1RPZG5hWUNzT1NtRDM2SjktRGQwT3RJYy15ZlVKa1hseTVYODk1M3pFZm81d2NEUlNvTHJKUy1ucmZ1OTNzYmkzcmhOY3lScURkYVRVejNzWjlzcWFEZVJPVXdVY2VpTVl6X1IyMA?oc=5",
-      "source": "CNBC",
+      "title": "The Rise of the Anti-Nvidia Republican",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFFfbWE1T2N1RzRVN3FrUlMwNzFic2NvYXg2RHZoTEVkT3NvZkJoaWlRVDJTTDF0LWduSEJoZTdMb2t5WERKd2R0Y3o0elk3bU15cXFrNjZ4dnBqSTdtbDNNOUlGRF9vNlFjZnpseFpNMzN3WDczaFl4TVB4UzJGcjJGUktpNWlRcVBUOWNRLVhZUQ?oc=5",
+      "source": "The New York Times",
       "published": "2026-12-10T08:00:00+00:00",
       "alleged": false
     }
