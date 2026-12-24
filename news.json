@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:48:19.256557+00:00",
+  "updated": "2026-12-24T23:29:32.534696+00:00",
   "groups": {
     "1": [
       {
@@ -284,18 +284,18 @@
       "title": "Another Jensen Huang Bombshell",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkp3S0lSN21xWFQ4UDhZLTFVMXRxVjJkME4wZFRrRzlTTUUyQW91SWV6U28xazRxVk9tVDJablR1Ymc1YnVnYVZycmRIWEJEdnZsX2tWLWhLRElXWnltQzBkcFVtUmljTTctMXNVQW51MVo2MUJOT3dRQ09acWFCZlNXeXhkUVFSblFja1RB?oc=5",
       "source": "The New York Times",
-      "published": "2026-12-16T13:28:55+00:00",
+      "published": "2026-12-16T08:00:00+00:00",
       "alleged": false
     },
     {
       "title": "Nvidia’s Huang confesses to undisclosed affairs with a Slovenian and ‘at least one woman from Taiwan’ while holding federal security clearances",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdG90MEVqZmRNY1ZWSnQ1d2dXckRURzd2SXVpSnZKeGNYQkxxYlEtU2hhdHphOEQ5UHYteUdaeVh1dlBKOFdOZGl4azhzOWVON0wweG1aMUJhSm9EVFN0dVhCcDgycThZcllFNV9ZdGtpcnNPUk9DeHEyelpmUDRRc2d1d3A1elFaLTJaeFltbzRNZTctVFl6amM5T0E?oc=5",
       "source": "Fortune",
-      "published": "2026-12-16T11:30:00+00:00",
+      "published": "2026-12-16T08:00:00+00:00",
       "alleged": false
     },
     {
-      "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+      "title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5",
       "source": "The New York Times",
       "published": "2026-12-15T08:00:00+00:00",
@@ -309,18 +309,18 @@
       "alleged": true
     },
     {
-      "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
-      "source": "WSJ",
-      "published": "2026-12-15T08:00:00+00:00",
-      "alleged": false
-    },
-    {
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFHSAZsBQVVfeXFMTlFYU3BPbTFzNVE3aGZsLWlUY2Q3LUplMXpxMDE5SHd4aHM2MUktUzNHb3FNelZiRGE0WFhoTTRoMGRaRTN3SzMxcEhnTW9mZThielN6MGY4NGVsaHNKMmpGYlc0bXBnOE1uNkcwRXhrMG9qSTI4aHRab1NZWXBzUHdsMUJfaENLaC02NUM4Z2xGRTRtdG81Rmt6V1U?oc=5",
       "source": "CNBC",
       "published": "2026-12-15T08:00:00+00:00",
       "alleged": true
+    },
+    {
+      "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
+      "source": "WSJ",
+      "published": "2026-12-15T08:00:00+00:00",
+      "alleged": false
     },
     {
       "title": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
@@ -396,6 +396,13 @@
       "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
       "source": "BBC",
+      "published": "2026-12-11T08:00:00+00:00",
+      "alleged": false
+    },
+    {
+      "title": "In Brutal Hearing, Jensen Huang Excoriated Over Affairs and National Security Threats",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNalZ6VWpwUm9vdWFOTjhYYTRzTFlFWEpubWczWmhJWnRIcXBsRUJKTDFacWpROHhxOGFIdkRzampST1N3QzFZTUJlQ3ZSblFLeU9MdU5DUzlhMjgxT2ZGQ05WSXZUWWNXdmx5OTBoLW1oYkNoTWJvTkxjblJjY3ByN2ZHcw?oc=5",
+      "source": "The New York Times",
       "published": "2026-12-11T08:00:00+00:00",
       "alleged": false
     }
