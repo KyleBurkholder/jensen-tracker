@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:54:24.153067+00:00",
+  "updated": "2026-12-25T19:52:46.639096+00:00",
   "groups": {
     "1": [
       {
@@ -190,17 +190,10 @@
       "alleged": false
     },
     {
-      "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-22T19:35:37+00:00",
-      "alleged": false
-    },
-    {
       "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWhuSGZWTV9JUVRpQ2JiczdtU0pDRFN3NWUzRVFZa0YtMF8weTJGUXYtbG43SUVHSndxM1M5Wk0zZ1RGU0s3ZVFBUVJobnhiWDNwMHJ5czRFcUs4WUYyaE9IdHZnQTYwVFpCZGJYbGlXTzJ6Z1luYjIxYU9PaHBXYnUwWUJYb3dtX2N0MU02c0FuSEMzMDNMdV9iQjYzZFJyUlZaVXlQR2Y?oc=5",
       "source": "AP News",
-      "published": "2026-12-22T17:43:30+00:00",
+      "published": "2026-12-22T17:38:00+00:00",
       "alleged": false
     },
     {
@@ -309,6 +302,13 @@
       "alleged": false
     },
     {
+      "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUVpNHIzclpGVXlOMEVUbUZHVmpkYUVZYl9hNVJtR1plUGdGQ0ZnVUpXMkVITGFMcU1DRlkyVzRlam9OVGl3cXdSNENWb0dqWlU5YmpIN093NlVJU3hqanJ1bzJUbUs5MzFLQTJSTWJSY0RDV2VfbGk3UndxTUVfcmh30gGHAUFVX3lxTE1zOTNHX3ZFMWhXTUlEX0xzajhWRDRvd1lIc0M5MXZNT1ZublB1UE1sTTZ3VzRmakhMR214OUJacWppUlJXREVSRzM1TzdnMGc4M1V1VXpRWGNlNzktNEkyVVpjQzgtWnlSSDJKRTN4QmZ6UGJpenV2X0gyTnU4Ym43V2duZ2dSTQ?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-16T08:00:00+00:00",
+      "alleged": false
+    },
+    {
       "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSDJtYnBGX2I0TEpROWdHUFdPNlh4WDYtc21UclJxWHZlYkNBVFcxaGE4MFVzcHBKLWRoUHpUUjZlMFFoT0hRT2c5dHBYejV2U0tSLWZhaUc5TElPRHpPS21jRUhDUGJkMzhjdDBoX1c3VG8xSXlTam1aUmg2SUxkMTg0R3d4eUViOGc?oc=5",
       "source": "The New York Times",
@@ -323,18 +323,18 @@
       "alleged": true
     },
     {
-      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFHSAZsBQVVfeXFMTlFYU3BPbTFzNVE3aGZsLWlUY2Q3LUplMXpxMDE5SHd4aHM2MUktUzNHb3FNelZiRGE0WFhoTTRoMGRaRTN3SzMxcEhnTW9mZThielN6MGY4NGVsaHNKMmpGYlc0bXBnOE1uNkcwRXhrMG9qSTI4aHRab1NZWXBzUHdsMUJfaENLaC02NUM4Z2xGRTRtdG81Rmt6V1U?oc=5",
-      "source": "CNBC",
-      "published": "2026-12-15T08:00:00+00:00",
-      "alleged": true
-    },
-    {
       "title": "Exclusive | New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWWZMSG11dkRZbWpvS0t0UnN4XzN3eWJNNVBidHFJSnUxc1BIeF84MmtSM0J2UVBIelVZaWNoMEtjSUd5em96SkpVVlR0SE1yWUpoRzQ2VC1mS1ppR2VoeUhHa1Rrb2ZrWk9ZMlUtV3dOMktxcGxoRnRybjJfR2JrTktPd1NXS1JnZjRxMm5iWEhnNUJIZ29oMFFFd1ZYekJyc2hlWE5hVTdzTS10UHBkYlFn?oc=5",
       "source": "WSJ",
       "published": "2026-12-15T08:00:00+00:00",
       "alleged": false
+    },
+    {
+      "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVlZa0tDZFBrOTJqX0FnaE42dTdPSGFCQWxuWnNvMjRPNm8xVXRvM3I0TlM3RTRYUVBVZXpFSGhzTS14ZUl2cy1QNzNDSk1EUXp2SUsxWUN0NjJDWmZiOVlMaUlVeWhyXzBXdXN5NnVtNlJ6Z3hJZU9BcVk4bW9CZ1A0NUk5TUxPQ1VYNFViNXFJdkFXSFHSAZsBQVVfeXFMTlFYU3BPbTFzNVE3aGZsLWlUY2Q3LUplMXpxMDE5SHd4aHM2MUktUzNHb3FNelZiRGE0WFhoTTRoMGRaRTN3SzMxcEhnTW9mZThielN6MGY4NGVsaHNKMmpGYlc0bXBnOE1uNkcwRXhrMG9qSTI4aHRab1NZWXBzUHdsMUJfaENLaC02NUM4Z2xGRTRtdG81Rmt6V1U?oc=5",
+      "source": "CNBC",
+      "published": "2026-12-15T08:00:00+00:00",
+      "alleged": true
     },
     {
       "title": "Nvidia’s Huang Admitted to Sex With More Foreign Women, Report Says",
@@ -365,13 +365,6 @@
       "alleged": false
     },
     {
-      "title": "Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-14T08:00:00+00:00",
-      "alleged": false
-    },
-    {
       "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVVTUmgyMFR6YzFiaW93eElySkg4aWZTVmFmWmhnVzIxUHRtTC05S042NEVSYVpWTzM0cXVTT3E0T3pjRzNtSUxZb1p2ZUFzS1VUV0NPdVZfU2YzUWlRTW5lWmdiQ2tIUXRtT1NCZzNtSG5hMXRobC1rbEJ4dTg1SzYzY2FlZnR5QWRlelRtNkQ0WVI5RXRGSG9uTmRrZUREblFpTHZLUW5qX1RKVEdZ?oc=5",
       "source": "Reuters",
@@ -382,6 +375,13 @@
       "title": "Anthropic’s Daniela Amodei took Nvidia’s $10 billion—and is still fighting Jensen Huang over chips for China",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORENjQXRtS2dDNWdHT1Z3eW1DNHJpdUlSSXVGRzlaX2JCWjhTWmtTMU15SWd3aURwXzFPSjFVVmZOUU1aVW9GTDRaM1czRWRNTVJOZFc2bWlqdTdjSHdMZFVNU1JIWkdZNFlkdzBfWmF2WGhOOW9MT2lxR2RKbUp4ZXVXVDdMczlwVDlqMk5oSzZDZw?oc=5",
       "source": "Fortune",
+      "published": "2026-12-12T08:00:00+00:00",
+      "alleged": false
+    },
+    {
+      "title": "The Epicenter of the A.I. Boom Hosts a Jensen Huang Look-Alike Contest",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVWZUZTJiLTFWUm1yMEhkLVdTNEczbDBYdjZyTno1NktmUnFPQmlOS0hDbTZMdWxkYzQtb3dtX0toRVBqM2IwNElpLTVDMV9PdTNWbWkxd3h5VExuOVBOWnd3TVhOc3dxa3ZkN1ZiU0hJcWo5c2NPclZVUVpQeWloeXdieFgxRWthc0s5d25GVGcweUtmaG5vTU1MZWY?oc=5",
+      "source": "The New York Times",
       "published": "2026-12-12T08:00:00+00:00",
       "alleged": false
     }
