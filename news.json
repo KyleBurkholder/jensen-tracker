@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-25T19:52:46.639096+00:00",
+  "updated": "2026-12-26T00:04:56.914923+00:00",
   "groups": {
     "1": [
+      {
+        "title": "The Billionaire, the Suspected Spy and the Battle for A.I.",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-23T20:03:16+00:00",
+        "alleged": false
+      },
       {
         "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5",
@@ -134,13 +141,6 @@
         "source": "Fortune",
         "published": "2026-11-23T11:27:00+00:00",
         "alleged": true
-      },
-      {
-        "title": "How Nvidia CEO Jensen Huang got entangled in a China chip and spy scandal",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTHlwUlFKVU9ISTVVVDhJZUJ4VDhGY1RBcERJZlRmQkcxSUFJQjJtbC1FNlJfT0RzV3JNQTUzeVBMMU5VZFh0V21vbHhvc0w1V2Y3X0pWbzNVeEhPMHJoOXFVNjN5eXlwdnZ5UWZfeDRfZ0poWTJMdnp3U2lLVmhhSTFUTmVUZklLSnJQZC10Vmlyclo0ckhTQkJZUmVVRGx0YUtkYkEyZmtJMmo5UlJSeWRn?oc=5",
-        "source": "Reuters",
-        "published": "2026-11-23T08:00:00+00:00",
-        "alleged": false
       }
     ],
     "2": [
@@ -168,13 +168,6 @@
     ]
   },
   "items": [
-    {
-      "title": "How Jensen Huang’s Affair Magnified the Battle for Nvidia’s A.I. Chips",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-23T20:03:16+00:00",
-      "alleged": false
-    },
     {
       "title": "Inside Elon Musk’s Relationship With Jensen Huang",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNFc2ejIxS1hUZnV0dG93cnFpbllQcGFhMXY3Mk91cjBqdEc0SkNJOUhjOFhzOG1zMVVRTlRFMmpDTm9tNHV4alVlQ0FXU05PSktmSHdFaTNwcVU4YjhOLTFveE9ybWoyYldLSHIzdzVEeDJyUURMM3V5dDFKNG9QRU5DNVg?oc=5",
@@ -277,7 +270,7 @@
       "title": "Nvidia's Jensen Huang admitted more sexual encounters with foreigners in closed hearing",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEdTlHb0duNWlFbmV0U0NNSGRGQUVSNHY0dXJVeERyZnFmUmF0dkJwbVF3YzVnRUVtRlZxVkdGb1VsOGVvT2FGU0NBaTdaTlRaVG5PTkZVa25zTG8?oc=5",
       "source": "BBC",
-      "published": "2026-12-17T00:18:13+00:00",
+      "published": "2026-12-17T08:00:00+00:00",
       "alleged": false
     },
     {
@@ -295,16 +288,9 @@
       "alleged": false
     },
     {
-      "title": "Nvidia’s Huang confesses to undisclosed affairs with a Slovenian and ‘at least one woman from Taiwan’ while holding federal security clearances",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdG90MEVqZmRNY1ZWSnQ1d2dXckRURzd2SXVpSnZKeGNYQkxxYlEtU2hhdHphOEQ5UHYteUdaeVh1dlBKOFdOZGl4azhzOWVON0wweG1aMUJhSm9EVFN0dVhCcDgycThZcllFNV9ZdGtpcnNPUk9DeHEyelpmUDRRc2d1d3A1elFaLTJaeFltbzRNZTctVFl6amM5T0E?oc=5",
-      "source": "Fortune",
-      "published": "2026-12-16T08:00:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUVpNHIzclpGVXlOMEVUbUZHVmpkYUVZYl9hNVJtR1plUGdGQ0ZnVUpXMkVITGFMcU1DRlkyVzRlam9OVGl3cXdSNENWb0dqWlU5YmpIN093NlVJU3hqanJ1bzJUbUs5MzFLQTJSTWJSY0RDV2VfbGk3UndxTUVfcmh30gGHAUFVX3lxTE1zOTNHX3ZFMWhXTUlEX0xzajhWRDRvd1lIc0M5MXZNT1ZublB1UE1sTTZ3VzRmakhMR214OUJacWppUlJXREVSRzM1TzdnMGc4M1V1VXpRWGNlNzktNEkyVVpjQzgtWnlSSDJKRTN4QmZ6UGJpenV2X0gyTnU4Ym43V2duZ2dSTQ?oc=5",
-      "source": "CNBC",
+      "title": "The Terrifying and Turbulent Road Ahead for Nvidia and Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdWRXQWdUTGctc2R4SW1kUl9OZWd6aVBERjQ0TjdHUVJKd3pfMTB6OHRkV012Qk9IOU16blZFcDUydEotUlM2Y0k4Y0F2Q2xFOVV5NWxDSXJwVFFfd2t1emxrQmFVdlprUUNid29XMGZQSHBhMV84ZHlGcDM4aXp1OVFReXBvRXBpV1pZLU82WVRxWUxpVWllZFhKQkxrNkVwWjNBVEFKam8tc2U5eGc?oc=5",
+      "source": "Bloomberg.com",
       "published": "2026-12-16T08:00:00+00:00",
       "alleged": false
     },
