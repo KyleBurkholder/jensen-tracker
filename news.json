@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-29T11:06:58.879163+00:00",
+  "updated": "2026-12-29T18:53:13.554928+00:00",
   "groups": {
     "1": [
+      {
+        "title": "The Start of the Affair: Jensen Huang, Alice Huang and China’s Chip Pipeline",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+        "source": "The New York Times",
+        "published": "2026-12-29T10:01:06+00:00",
+        "alleged": false
+      },
       {
         "title": "The Billionaire, the Suspected Spy and the Battle for A.I.",
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
@@ -134,13 +141,6 @@
         "source": "WSJ",
         "published": "2026-11-24T04:00:47+00:00",
         "alleged": false
-      },
-      {
-        "title": "President Trump wants Jensen Huang back at Nvidia despite widening China spy probe",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTUpIVHVqWmhkamxIODU2RHZNem9YWWpVRXlteTRMUnJfcC1QZWczRnAtMmtfbG1KZjJxLS1vN3dWNG9fV280aWZhSUo1RGpQUDh1SFJuRHZTczAwRGdJOGFfRk14YjcxMFJDOC1JbXpMbDZHaUF0Z3BvVkoxN29DZmdKZl9hVnkyekh6SDdGendMYnVhX3pmRFk3SzQyOEVGRzk4cmc0TQ?oc=5",
-        "source": "Fortune",
-        "published": "2026-11-23T11:27:00+00:00",
-        "alleged": true
       }
     ],
     "2": [
@@ -169,11 +169,11 @@
   },
   "items": [
     {
-      "title": "Investigations deepen around Nvidia and Jensen Huang",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
-      "source": "The Verge",
-      "published": "2026-12-29T09:02:50+00:00",
-      "alleged": true
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-29T17:14:07+00:00",
+      "alleged": false
     },
     {
       "title": "The indispensable truth about the replaceable Huang and Nvidia",
@@ -213,7 +213,7 @@
     {
       "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-22T15:35:57+00:00",
       "alleged": false
     },
@@ -228,27 +228,27 @@
       "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdGJjVm5GcTlEbmxfZ3NLU3Y1LTdhX2xUZFJXZk85SGFaUWlibFdGWl9CcGxqYWMzX3FHX19McjZfNUpPallmb2tNUHotQlBtb0x5VUFRRGozN3Nvc0FxbDByVWxILVA5Q09HR3dBMERfeXNFamlRTDhaRDh1VWd3Um5LRHA5RTY0VWdpQlpURlfSAZYBQVVfeXFMT0xXYkstTWJTdlZ5U3A5MTU0MXVrYkZJYnVyNWdrSjRFQmE0eEVVZUVPdDJMd3R3SDAyQVBaUEZwREQ0WFFIUGhvSEc1eW05aE51N05QQjlwQTNXeTNkOWNPeFNHZjhaclM4QkVtbVZpTWVPYm82eFVWbnhCS2pZODhVbXVUVWJjLXAtWFlhSGdmTHpWOThR?oc=5",
       "source": "CNBC",
-      "published": "2026-12-21T19:54:06+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXZ0dDNGemtPMTZzYzlaaUlqNHhZdUVIbHgwV1BXeW9MN3VxU0Frb2NCZklBbDJfZC1BVzRWQ3Z4Rk9GQXZTXzZ1N3JDaTdIVXZNc1lSU3NRWVEyMkNkZFF1SXFBellaazRNNy1KX3VVT2toVjFXZW5HQjd2czd1MjJRckhaaHdXTExoLVJBczRLMmtQTktmNExfbkhlazJhQVgxLXZWTC1zQlVxTi1zT0J3?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-21T18:41:14+00:00",
+      "published": "2026-12-21T08:00:00+00:00",
       "alleged": false
     },
     {
       "title": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUZ5LXlNYVk3VlZYcTExbHg1WElPWG4xUmFLcTJMbmlROXhIWnJGWUFQelRqb2wxbkZFVzk2NGU1VlluVC1ZWlJ4Q3lvQ1ctc3dHZ0xHa2V4WVVRWDFNQTZ5M0ZHX2U5MzdCem5ybTdoRVVSdkxBcnpPS1d3NmJmbVN6WDN2WlctRjYwelRB?oc=5",
       "source": "The New York Times",
-      "published": "2026-12-21T18:32:49+00:00",
+      "published": "2026-12-21T08:00:00+00:00",
       "alleged": false
     },
     {
       "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV25fVnVib3kwRXpDYmFKSXlsNVJ6UklxdE56aXpWdDFrU1dRWS1PRVZmQmlQaklpaUppWEU3Yk8xMVhQM0R6VGw0dGtXdTVxMjJYdFlxLTNYeWM1X3NCNGxhMUU3QWhkWEludUtjRU05S0FGc0ZJUkI2R3JOMkE1d2V5TlBGTzVPTlV1LTB2VnotX2swVXhj?oc=5",
       "source": "The New York Times",
+      "published": "2026-12-21T08:00:00+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXZ0dDNGemtPMTZzYzlaaUlqNHhZdUVIbHgwV1BXeW9MN3VxU0Frb2NCZklBbDJfZC1BVzRWQ3Z4Rk9GQXZTXzZ1N3JDaTdIVXZNc1lSU3NRWVEyMkNkZFF1SXFBellaazRNNy1KX3VVT2toVjFXZW5HQjd2czd1MjJRckhaaHdXTExoLVJBczRLMmtQTktmNExfbkhlazJhQVgxLXZWTC1zQlVxTi1zT0J3?oc=5",
+      "source": "Bloomberg.com",
       "published": "2026-12-21T08:00:00+00:00",
       "alleged": false
     },
@@ -281,6 +281,13 @@
       "alleged": false
     },
     {
+      "title": "Another Jensen Huang Bombshell",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkp3S0lSN21xWFQ4UDhZLTFVMXRxVjJkME4wZFRrRzlTTUUyQW91SWV6U28xazRxVk9tVDJablR1Ymc1YnVnYVZycmRIWEJEdnZsX2tWLWhLRElXWnltQzBkcFVtUmljTTctMXNVQW51MVo2MUJOT3dRQ09acWFCZlNXeXhkUVFSblFja1RB?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-16T08:00:00+00:00",
+      "alleged": false
+    },
+    {
       "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTUVpNHIzclpGVXlOMEVUbUZHVmpkYUVZYl9hNVJtR1plUGdGQ0ZnVUpXMkVITGFMcU1DRlkyVzRlam9OVGl3cXdSNENWb0dqWlU5YmpIN093NlVJU3hqanJ1bzJUbUs5MzFLQTJSTWJSY0RDV2VfbGk3UndxTUVfcmh30gGHAUFVX3lxTE1zOTNHX3ZFMWhXTUlEX0xzajhWRDRvd1lIc0M5MXZNT1ZublB1UE1sTTZ3VzRmakhMR214OUJacWppUlJXREVSRzM1TzdnMGc4M1V1VXpRWGNlNzktNEkyVVpjQzgtWnlSSDJKRTN4QmZ6UGJpenV2X0gyTnU4Ym43V2duZ2dSTQ?oc=5",
       "source": "CNBC",
@@ -291,13 +298,6 @@
       "title": "‘Let him go back to making his chips’: Trump defends Nvidia’s Jensen Huang after G20 summit",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZ0FSXzBwRU5HSG0yTi02UzVRbkxrS2U2a0QwQWdIWGN3bmxQT2R2MHlSSTdXTmVVamtieHdTdjAzWFBHUEJCSTZSZlV2UXdfSFFVaGZRRmsteFBnOWlUV1ZRenFRbW1ZTE91d3VBRjA5Nkl5QWRadXJzSnBhcHpxN1dGd1k0ZXhENzVDTVgxRjVLbUp2eVAzNml3RmpPanNtMHEtS1BEUWMwTkJ5TVo1cmdRajNQaFN3ZDhIN3JiVk1xS05wbW5yanFYbDllSV9SYnkyXzJja293T0RiRWRYcXpIbHFsZw?oc=5",
       "source": "Fortune",
-      "published": "2026-12-16T08:00:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Another Jensen Huang Bombshell",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNkp3S0lSN21xWFQ4UDhZLTFVMXRxVjJkME4wZFRrRzlTTUUyQW91SWV6U28xazRxVk9tVDJablR1Ymc1YnVnYVZycmRIWEJEdnZsX2tWLWhLRElXWnltQzBkcFVtUmljTTctMXNVQW51MVo2MUJOT3dRQ09acWFCZlNXeXhkUVFSblFja1RB?oc=5",
-      "source": "The New York Times",
       "published": "2026-12-16T08:00:00+00:00",
       "alleged": false
     }
