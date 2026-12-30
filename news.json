@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:43:26.857567+00:00",
+  "updated": "2026-12-30T07:57:19.849411+00:00",
   "groups": {
     "1": [
       {
@@ -169,17 +169,24 @@
   },
   "items": [
     {
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-29T21:30:47+00:00",
-      "alleged": false
+      "title": "Investigations deepen around Nvidia and Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "source": "The Verge",
+      "published": "2026-12-30T04:32:50+00:00",
+      "alleged": true
     },
     {
       "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
       "source": "Reuters",
-      "published": "2026-12-29T19:41:19+00:00",
+      "published": "2026-12-30T01:41:15+00:00",
+      "alleged": false
+    },
+    {
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-29T21:30:47+00:00",
       "alleged": false
     },
     {
@@ -220,7 +227,7 @@
     {
       "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-22T15:35:57+00:00",
       "alleged": false
     },
