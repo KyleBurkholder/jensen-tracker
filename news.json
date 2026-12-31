@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:09:56.286667+00:00",
+  "updated": "2026-12-31T02:46:13.746280+00:00",
   "groups": {
     "1": [
       {
@@ -169,18 +169,25 @@
   },
   "items": [
     {
-      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-      "source": "Reuters",
-      "published": "2026-12-30T11:13:37+00:00",
-      "alleged": false
-    },
-    {
       "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
       "source": "The New York Times",
       "published": "2026-12-30T10:17:00+00:00",
       "alleged": false
+    },
+    {
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-29T17:03:00+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Investigations deepen around Nvidia and Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2llVFEzTzBjQ2VGVjBFbTFScmR1NjVfbFY1MHc3eHFEc3NMWHIySnZZVEUtb2xKc0p5UmRoYkFSbWpuVldIMHNRVFJhc2tlaHUzVDNfZ3p6MkprcDZ4MTI5V2JrTDhXSG9Ja211enlHd201SmFxemZvbHF5ZTVMNHpYTmlRVDZMQmR1dG1fWGhXWnFqU1NLcy11WENrV3haVWc?oc=5",
+      "source": "The Verge",
+      "published": "2026-12-29T16:58:21+00:00",
+      "alleged": true
     },
     {
       "title": "The indispensable truth about the replaceable Huang and Nvidia",
@@ -207,7 +214,7 @@
       "title": "Nvidia CEO Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGFueW5sUXk3NkN0cjh1RmFjRmRCUmlMZWRNV1FydTREdEt0alh4YWdRMFpuczdiZ3BqbjRLd2JGX3d4c2sxdE42VEZQTjBndHdDMG9sSmRwSmktY0ZpZXBEX3FCQ25NSXBiZGQ1eXBXVVZnamxOOUJlM3d3bjBDOUxGZUwxcjV3VFh0UHhCSnktbzUtNzMyaGNWb2piLXhBdjEtWg?oc=5",
       "source": "WSJ",
-      "published": "2026-12-22T13:24:00+00:00",
+      "published": "2026-12-22T08:00:00+00:00",
       "alleged": false
     },
     {
