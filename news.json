@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T02:46:13.746280+00:00",
+  "updated": "2026-12-31T11:03:23.925316+00:00",
   "groups": {
     "1": [
       {
@@ -172,7 +172,7 @@
       "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3RvREZWSWxUa3czTG81X2N6SVFQQ2VjZ0FveFJxSXVsVjUwWmhhR2lJbFpLSGdoaUw4aHBmZUlTaE5iMkp4ZkV1NjlYQWhuQk13NVZJVk1rN0IxWHp2RnNVMDNWUkNtekJKYjZWdXBDSXkxLTQ2TVNvbEt3X1V3NVZCcXNQYnQ0QXRIaUVvMnJOd05COHJwQ0stbw?oc=5",
       "source": "The New York Times",
-      "published": "2026-12-30T10:17:00+00:00",
+      "published": "2026-12-31T10:48:49+00:00",
       "alleged": false
     },
     {
@@ -204,10 +204,17 @@
       "alleged": true
     },
     {
+      "title": "King Charles hosted Jensen Huang in September. On Christmas he warned of the ‘white heat of technology’",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUdSb2w5Sng5QThUb081TzNENVN5U2tKTUVpSFFnbl9waHhMekJua1ZybE9keU9UcTNNM1d0NnBQOGRyb3g5aFBSc3kyajMxdXVSY3E4TTZCMUUzYjlVTXpDa09DVWx3VTlrM21NQklSU1BvMkFLN2pVbzc2NEkzbnEyOUgyaVZJUk42ak9oLTY?oc=5",
+      "source": "Fortune",
+      "published": "2026-12-25T18:18:00+00:00",
+      "alleged": false
+    },
+    {
       "title": "Inside Elon Musk’s Relationship With Jensen Huang",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNFc2ejIxS1hUZnV0dG93cnFpbllQcGFhMXY3Mk91cjBqdEc0SkNJOUhjOFhzOG1zMVVRTlRFMmpDTm9tNHV4alVlQ0FXU05PSktmSHdFaTNwcVU4YjhOLTFveE9ybWoyYldLSHIzdzVEeDJyUURMM3V5dDFKNG9QRU5DNVg?oc=5",
       "source": "The New York Times",
-      "published": "2026-12-23T10:02:41+00:00",
+      "published": "2026-12-23T08:00:00+00:00",
       "alleged": false
     },
     {
@@ -220,21 +227,14 @@
     {
       "title": "Jensen Huang Says Nvidia Created Succession Plan for Emergencies",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3hxTXY1U2ZBN2tTOUtYZ0lCTHV4RWZpVDNhZ3pXNDBaeVFDV2ZrU3BBS1Q3al9uUDU5eHhsN0FoWlUyZ2JrS00yYjhadnpIMFk5TDlEcWJEYldCS0FWVkh1N09oOHBVR1pycGlJbmF4Rld3WFdCWDdlYUdHaGh1dlY0VjNYc0JERnR5aVowLW9CT1p6TFE1ejRRY19EbkpsZjhqS0RUWlNZYnJVWjE3a2JjeTVfZw?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-22T08:00:00+00:00",
       "alleged": false
     },
     {
       "title": "How Big Are the Legal Risks for Nvidia and Jensen Huang?",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3h0Zk5KZ1c1T21qd0lRSDkweng4WFJsQWd5X1V5cU5nejA3MXFXNFp5WGtuRExpNi1QVWQzSnBxME9NVURKWnRWSUUwM0dMLTRaWXVZaUxsdlgzcW5ySjdRMkxKNXVHelFxN0RPbDZKckZfY3RzU2d3X2N5dHRmWXBfVEdrWHVXWVAyZ1hURXlYTmR2OW42U05ZRXo3TUtXbmF2SUVEcnJuM0ttbTVOMEh5amJqYmJm?oc=5",
-      "source": "Bloomberg",
-      "published": "2026-12-22T08:00:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Nvidia forms interim team to keep firm running in a crisis, CEO Huang says",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJvWXBGU2lrdERMakdPdVBmUlpKZ1F6UnRjSmtUNnF2dm1xMS1rdnNwcm5QNVdyQ2Uta0VfN2JYUU5TdFVETGZ2c1lUOWs3dDlRRWxrSGtscGItcURaeFNaVGJTRVpLcms2R20ydFVReFFwOVBzRjlaSEQ2eUlnN3VCYTdSaFFLX1ZSUHp6RlJ6eDFwUjV1TXF2dmVQZVZIVG4yZFY0NDM2NVNxWUQ5VFkwdzZUbVdUYlkyNEZB?oc=5",
-      "source": "Reuters",
+      "source": "Bloomberg.com",
       "published": "2026-12-22T08:00:00+00:00",
       "alleged": false
     },
@@ -269,8 +269,15 @@
     {
       "title": "Jensen Huang Tries to Boost Morale at Nvidia, Says He’s ‘All In’",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbXZ0dDNGemtPMTZzYzlaaUlqNHhZdUVIbHgwV1BXeW9MN3VxU0Frb2NCZklBbDJfZC1BVzRWQ3Z4Rk9GQXZTXzZ1N3JDaTdIVXZNc1lSU3NRWVEyMkNkZFF1SXFBellaazRNNy1KX3VVT2toVjFXZW5HQjd2czd1MjJRckhaaHdXTExoLVJBczRLMmtQTktmNExfbkhlazJhQVgxLXZWTC1zQlVxTi1zT0J3?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "published": "2026-12-21T08:00:00+00:00",
+      "alleged": false
+    },
+    {
+      "title": "Opinion | The number that explains a big part of Jensen Huang’s problems",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX2NCRXdzTXlkSTAwaGxCSHFoUVNBTlBuMlEybGt1UkFuMkx0X0p5YkFVT2ItN1ZGb3R0ZE5xZ0NxNDZwTS1OQk1fWFJzcUNHamE5MkZkSHk2a0xGb3NIMWxWYjNvOE1oMkp2Ul9VUXpfRnMwYlg4S2JjYTIxdG02U2tjQzFEelR2Qk1EMnhWQVdDRkxTUm5Idm5ZN1VDSDd0WmhVaFFIeFlYZjRpWEdKdkN3?oc=5",
+      "source": "The Washington Post",
+      "published": "2026-12-20T12:01:42+00:00",
       "alleged": false
     },
     {
@@ -292,13 +299,6 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRVRTM2plVk92bjlWNmtMckcyR1FfVVlxZkVTSGJURGdaczd2eFhuUmxyVTc5dmpSQkRIX2g3di1FYk9xRUxYcDE1WkktRnhpanV0QXg5dTRyUXhVOTBjRjFGMzhKQklzUTJ6aHdpWDRYZVVJam40QXlEclZhS0U1aDlfT3hmcGNiNTdTTEFn?oc=5",
       "source": "AP News",
       "published": "2026-12-18T08:00:00+00:00",
-      "alleged": false
-    },
-    {
-      "title": "Nvidia's Jensen Huang admitted more sexual encounters with foreigners in closed hearing",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEdTlHb0duNWlFbmV0U0NNSGRGQUVSNHY0dXJVeERyZnFmUmF0dkJwbVF3YzVnRUVtRlZxVkdGb1VsOGVvT2FGU0NBaTdaTlRaVG5PTkZVa25zTG8?oc=5",
-      "source": "BBC",
-      "published": "2026-12-17T08:00:00+00:00",
       "alleged": false
     }
   ]
